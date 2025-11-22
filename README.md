@@ -1,3 +1,6 @@
+# youtube link - https://youtu.be/j_sKTZIl8Jc <br>
+# (This youtube Video was made by me for explaining the project)
+
 # COVID-19 World Data Analysis and Visualization
 
 A comprehensive data analysis project using global COVID-19 data to explore regional distributions, key metrics (Confirmed, Deaths, Recovered), and a multi-criteria country ranking based on health outcomes.
@@ -113,4 +116,5 @@ A custom score was created by ranking all 187 countries against **13 separate cr
     ```bash
     jupyter notebook DATA VISUALIZATION PRACTICE/creating_plots.ipynb
     ```
+
     *(Note: The data file `country_wise_latest.csv` must be in the correct relative path as shown in the notebook for the code to run correctly.)*
